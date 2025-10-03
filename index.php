@@ -58,6 +58,7 @@ $greeting = greet($userName);
         <div class="info">
             <p><strong>Current time:</strong> <?php echo $currentDateTime; ?></p>
             <p><strong>PHP version:</strong> <?php echo phpversion(); ?></p>
+            <p><strong>Server:</strong> <?php echo $_SERVER['SERVER_SOFTWARE'] ?? 'Unknown'; ?></p>
         </div>
     </div>
 </body>
